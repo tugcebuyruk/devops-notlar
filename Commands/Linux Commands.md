@@ -16,18 +16,18 @@ tags: [command, linux]
 | ✅ `type <command>` | Is it a shell built-in or an external program? |
 
 ## Directories
-| Command | What it does |
-|---|---|
-| ✅ `pwd` | Print Working Directory — where am I? |
-| ✅ `ls` | List files and folders |
-| ✅ `cd my_dir1` | Change directory (go into a folder) |
-| ✅ `mkdir new_directory` | Make a directory |
-| ✅ `mkdir -p /tmp/asia/india/bangalore` | Make a whole directory hierarchy at once (parents too) |
-| ✅ `rm -r /tmp/my_dir1` | Remove a directory and everything inside (careful — no recycle bin!) |
-| ✅ `cp -r my_dir1 /tmp/my_dir1` | Copy a directory with its contents |
-| `ls -la` | Detailed list, including hidden files |
-| `cd ..` | Go up one folder |
-| ✅ `cd ~` | Go to my home folder (`~` = home directory, e.g. `/home/allen`) |
+| Command                                | What it does                                                         |
+| -------------------------------------- | -------------------------------------------------------------------- |
+| ✅ `pwd`                                | Print Working Directory — where am I?                                |
+| ✅ `ls`                                 | List files and folders                                               |
+| ✅ `cd my_dir1`                         | Change directory (go into a folder)                                  |
+| ✅ `mkdir new_directory`                | Make a directory                                                     |
+| ✅ `mkdir -p /tmp/asia/india/bangalore` | Make a whole directory hierarchy at once (parents too)               |
+| ✅ `rm -r /tmp/my_dir1`                 | Remove a directory and everything inside (careful — no recycle bin!) |
+| ✅ `cp -r my_dir1 /tmp/my_dir1`         | Copy a directory with its contents                                   |
+| `ls -la`                               | Detailed list, including hidden files                                |
+| `cd ..`                                | Go up one folder                                                     |
+| ✅ `cd ~`                               | Go to my home folder (`~` = home directory, e.g. `/home/allen`)      |
 
 ## Files
 | Command | What it does |
