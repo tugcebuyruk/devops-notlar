@@ -41,18 +41,18 @@ tags: [command, linux]
 | `cat >> new_file.txt` | **Add** text to the end of a file (`>` overwrites, `>>` appends) |
 
 ## Permissions *(later)*
-| Command | What it does |
-|---|---|
-| `chmod 755 file` | Change permissions |
-| `chown user:group file` | Change owner |
-| `sudo command` | Run as admin (root) |
+| Command                 | What it does        |
+| ----------------------- | ------------------- |
+| `chmod 755 file`        | Change permissions  |
+| `chown user:group file` | Change owner        |
+| `sudo command`          | Run as admin (root) |
 
 ## Processes and services *(later)*
-| Command | What it does |
-|---|---|
-| `ps aux` | List running processes |
-| `systemctl status nginx` | Service status |
-| `journalctl -u nginx` | Service logs |
+| Command                  | What it does           |
+| ------------------------ | ---------------------- |
+| `ps aux`                 | List running processes |
+| `systemctl status nginx` | Service status         |
+| `journalctl -u nginx`    | Service logs           |
 
 ## 💡 Patterns
 - Command structure: `command <options> <arguments>` → `echo -n Hello`
