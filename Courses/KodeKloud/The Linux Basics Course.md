@@ -21,7 +21,51 @@ started: 2026-11-11
 
 ### 2. Working with Shell – I
 - Introduction to Shell · Basic Linux Commands · Command line Help · Bash Shell
-- 
+
+#### The home directory
+- Every user gets their own folder under `/home`: `/home/allen`, `/home/michael`...
+- Users keep their files there; **other users can't access your files** in your home directory.
+- `~` (**tilde**) = shortcut for *my* home directory. The prompt `[~]$` means "I'm in my home directory".
+  - For Allen, `~` = `/home/allen`; for Michael, `~` = `/home/michael`.
+
+```
+/
+└── home
+    ├── allen      (~ for Allen)
+    │   └── Important/  code1, Payroll.txt
+    └── michael    (~ for Michael)
+        └── Directory1/  file1, file2
+```
+
+#### Command, options and arguments
+```
+command <options> <arguments>
+echo     -n        Hello
+```
+| Part | Example | What it is |
+|---|---|---|
+| **command** | `echo` | the program to run |
+| **option** | `-n` | changes *how* it works (usually starts with `-`) |
+| **argument** | `Hello` | *what* it works on |
+
+- `echo` → prints an empty line
+- `echo Hello` → prints `Hello`, then a new line
+- `echo -n Hello` → prints `Hello` **without** a new line (the prompt appears right after it: `Hello[~]$`)
+- Some commands need no options or arguments: `uptime` → how long the system has been running, number of users, load average
+
+#### Command types
+| Type | Examples | What it means |
+|---|---|---|
+| **Internal (built-in)** | `echo`, `cd`, `pwd`, `set` | Part of the shell itself |
+| **External** | `mv`, `cp`, `date`, `uptime` | Separate programs stored as files on the system (e.g. in `/usr/bin`) |
+
+```bash
+type echo   # → echo is a shell builtin
+type mv     # → mv is /usr/bin/mv
+```
+`type <command>` tells you which kind a command is.
+
+> Lab notes → [[Labs]]
 
 ### 3. Linux Core Concepts
 - Linux Kernel · Working with Hardware · Boot Sequence · Runlevels · File Types · Filesystem Hierarchy

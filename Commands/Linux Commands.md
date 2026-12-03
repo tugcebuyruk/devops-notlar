@@ -11,6 +11,9 @@ tags: [command, linux]
 | ✅ `echo $SHELL` | Show which shell I'm using (e.g. `/bin/bash`) |
 | ✅ `echo Hi` | Print text to the screen |
 | ✅ `cmd1; cmd2; cmd3` | Run multiple commands one after the other |
+| ✅ `echo -n Hello` | Print without a new line at the end |
+| ✅ `uptime` | How long the system has been running, users, load average |
+| ✅ `type <command>` | Is it a shell built-in or an external program? |
 
 ## Directories
 | Command | What it does |
@@ -24,7 +27,7 @@ tags: [command, linux]
 | ✅ `cp -r my_dir1 /tmp/my_dir1` | Copy a directory with its contents |
 | `ls -la` | Detailed list, including hidden files |
 | `cd ..` | Go up one folder |
-| `cd ~` | Go to my home folder |
+| ✅ `cd ~` | Go to my home folder (`~` = home directory, e.g. `/home/allen`) |
 
 ## Files
 | Command | What it does |
@@ -52,6 +55,7 @@ tags: [command, linux]
 | `journalctl -u nginx` | Service logs |
 
 ## 💡 Patterns
+- Command structure: `command <options> <arguments>` → `echo -n Hello`
 - `-r` = **recursive** → "the folder AND everything inside it" (used with `rm`, `cp`)
 - `-p` = **parents** → "create the missing parent folders too" (used with `mkdir`)
 - Paths starting with `/` are **absolute** (from the root: `/tmp/asia`); without `/` they are **relative** (from where I am: `my_dir1`)
