@@ -151,7 +151,33 @@ mkdir -p /tmp/asia/india/bangalore
 > ⚠️ Slide typos: `touch` prints nothing (the "Hi" under it is a mistake), and "CTLR + D" = **Ctrl + D**.
 
 ### Vi editor
-- 
+- **vi** = a text editor that works inside the terminal (servers have no Notepad/Word). Open a file: `vi index.html`
+- vi has **two modes**:
+
+| Mode | What you do there | How to get there |
+|---|---|---|
+| **Command mode** (default when vi opens) | move around, delete, copy/paste, save, quit — keys are *commands*, they don't type text | press **Esc** |
+| **Insert mode** | type text like a normal editor | press **i** |
+
+```
+vi index.html → Command mode ──(i)──▶ Insert mode
+                     ▲                    │
+                     └────────(Esc)───────┘
+```
+
+**Command mode keys**
+- Move: arrow keys or **h** (left) · **j** (down) · **k** (up) · **l** (right)
+- Delete: **x** = one character · **dd** = whole line
+- Copy & paste: **yy** = copy (yank) the line · **p** = paste
+- Commands start with **:** (colon) — they appear at the bottom of the screen:
+  - `:w` save · `:w filename` save as another file
+  - `:q` quit · `:q!` quit and **discard** changes
+  - `:wq` save + quit
+
+> ⚠️ The slide says `:q` = "Quit (Discard)", but vi refuses `:q` if there are unsaved changes — use `:q!` to really discard.
+> 🇹🇷 Takılırsan: önce **Esc**, sonra `:q!` → kaydetmeden çık.
+
+Full list: [[Vi Editor]]
 
 ### Package management (yum / apt)
 - 
