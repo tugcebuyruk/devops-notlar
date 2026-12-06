@@ -179,6 +179,42 @@ vi index.html → Command mode ──(i)──▶ Insert mode
 
 Full list: [[Vi Editor]]
 
+### User accounts, downloads, OS version
+#### User accounts
+```bash
+whoami                  # → matthew          (who am I?)
+id                      # → uid=1001(matthew) gid=1001(matthew) groups=1001(matthew)
+su aparna               # switch to user aparna → asks for aparna's password
+ssh aparna@192.168.1.2  # log in to another machine as aparna (user@host)
+```
+- **uid** = user ID · **gid** = group ID · **groups** = groups the user belongs to
+- **root** = the super-user (admin) — can do everything.
+- A normal user gets **Permission denied** for admin-only places:
+  ```bash
+  ls /root          # → ls: cannot open directory /root: Permission denied
+  sudo ls /root     # → anaconda-ks.cfg  initial-setup-ks.cfg
+  ```
+- **sudo** = run *one* command with root rights. Who may use sudo is set in **`/etc/sudoers`**.
+- In this course commands are shown *without* `sudo` to keep them short — add it when you get *Permission denied*.
+
+#### Download files
+```bash
+curl http://www.some-site.com/some-file.txt -O                # keeps the original name
+wget http://www.some-site.com/some-file.txt -O some-file.txt  # saves with the name I give
+```
+- `-O` (capital O) means different things: in **curl** "save with the remote file's name", in **wget** "save as this name".
+
+#### Check OS version
+```bash
+ls /etc/*release*    # list the release files
+cat /etc/*release*   # print them → CentOS Linux release 7.7 ... PRETTY_NAME="CentOS Linux 7 (Core)"
+```
+- `*` is a **wildcard** = "anything" → matches every file in `/etc` with *release* in its name.
+- `ID_LIKE="rhel fedora"` → CentOS belongs to the **Red Hat family** (see Linux distributions above).
+- `/etc/os-release` exists on almost every Linux (Ubuntu too) → `cat /etc/os-release` is the safest choice.
+
+Commands: [[Linux Commands]]
+
 ### Package management (yum / apt)
 - 
 

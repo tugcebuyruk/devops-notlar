@@ -40,12 +40,32 @@ tags: [command, linux]
 | ✅ `rm new_file.txt` | Remove (delete) a file |
 | `cat >> new_file.txt` | **Add** text to the end of a file (`>` overwrites, `>>` appends) |
 
+## Users
+| Command | What it does |
+|---|---|
+| ✅ `whoami` | Which user am I? |
+| ✅ `id` | My user ID (uid), group ID (gid) and groups |
+| ✅ `su aparna` | Switch to another user (asks for *their* password) |
+| ✅ `ssh aparna@192.168.1.2` | Log in to another machine as a user (`user@host`) |
+
+## Download files
+| Command | What it does |
+|---|---|
+| ✅ `curl <URL> -O` | Download a file, keep its original name |
+| ✅ `wget <URL> -O some-file.txt` | Download a file and save it with the name I give |
+
+## System info
+| Command | What it does |
+|---|---|
+| ✅ `ls /etc/*release*` | Find the OS release files |
+| ✅ `cat /etc/*release*` | Show which Linux and which version (e.g. CentOS 7) |
+
 ## Permissions *(later)*
 | Command                 | What it does        |
 | ----------------------- | ------------------- |
 | `chmod 755 file`        | Change permissions  |
 | `chown user:group file` | Change owner        |
-| `sudo command`          | Run as admin (root) |
+| ✅ `sudo command`        | Run a command as admin (root) — needs to be allowed in `/etc/sudoers` |
 
 ## Processes and services *(later)*
 | Command                  | What it does           |
@@ -55,6 +75,7 @@ tags: [command, linux]
 | `journalctl -u nginx`    | Service logs           |
 
 ## 💡 Patterns
+- `*` = **wildcard** → "anything": `/etc/*release*` matches every file in `/etc` with *release* in its name
 - Command structure: `command <options> <arguments>` → `echo -n Hello`
 - `-r` = **recursive** → "the folder AND everything inside it" (used with `rm`, `cp`)
 - `-p` = **parents** → "create the missing parent folders too" (used with `mkdir`)
